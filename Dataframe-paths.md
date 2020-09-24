@@ -1,10 +1,10 @@
-**Signal** $`B_c \to J/\psi \tau \nu_{\tau}`$
+**Signal process**
 
 ```
 /pnfs/psi.ch/cms/trivcat/store/user/friti/dataframes/BcToJpsiTauNu.h5
 ```
 
-**Normalisation $B_c \to J/\psi \mu \nu_{\mu}$**
+**Normalisation process**
 ```
 /pnfs/psi.ch/cms/trivcat/store/user/friti/dataframes/BcToJpsiMuNu_new.h5
 ```
